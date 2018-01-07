@@ -7,4 +7,8 @@ Based on my own experience (last two Ludum Dares, and several years as a softwar
 
 [This structure](https://github.com/mdblabs/onegamedesign/wiki/Project-Structure) may change. I will used it as a base for the [Kanban boards](https://github.com/mdblabs/onegamedesign/projects), on every two-weeks projects. Feel free to used it.
 
+## Tools
+Probably, I'll design several tools to support this creative process. Everyone will be freed accordingly. 
+
+[Here](https://github.com/mdblabs/onegamedesign/wiki/Tools) I'll also list third useful tools.
 
